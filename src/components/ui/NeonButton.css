@@ -1,0 +1,9 @@
+.neon-button {
+  background: transparent;
+  border: 2px solid var(--neon-blue);
+  color: var(--neon-blue);
+  padding: 12px 32px;
+  font-family: inherit;
+  letter-spacing: 2px;
+  cursor: pointer;
+}

@@ -1,0 +1,9 @@
+.tilt-text {
+  color: #eaf2ff;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 15px rgba(0, 120, 255, 0.6),
+    0 0 40px rgba(0, 120, 255, 0.3);
+}

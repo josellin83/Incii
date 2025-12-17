@@ -1,0 +1,29 @@
+.brand-hud {
+  position: fixed;
+  top: 30px;
+  left: 30px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 16px;
+
+  background: rgba(0, 20, 50, 0.6);
+  border: 1px solid rgba(0, 140, 255, 0.4);
+  backdrop-filter: blur(10px);
+
+  box-shadow:
+    0 0 20px rgba(0, 140, 255, 0.25);
+
+  z-index: 1000;
+}
+
+.brand-hud img {
+  width: 36px;
+  height: auto;
+}
+
+.brand-hud span {
+  color: #dceaff;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}

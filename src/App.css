@@ -1,0 +1,17 @@
+.section {
+  min-height: 100vh;
+  padding: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

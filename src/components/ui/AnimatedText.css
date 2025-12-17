@@ -1,0 +1,9 @@
+.animated-text {
+  color: #e6f0ff;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 8px rgba(0, 140, 255, 0.35),
+    0 0 20px rgba(0, 140, 255, 0.15);
+}

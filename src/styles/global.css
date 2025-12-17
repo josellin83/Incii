@@ -1,0 +1,21 @@
+.section {
+  min-height: 100vh;
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease;
+}
+
+.section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.cinematic-text {
+  color: #e8f1ff;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 12px rgba(0, 140, 255, 0.45),
+    0 0 30px rgba(0, 140, 255, 0.25);
+  will-change: transform, opacity;
+}
